@@ -44,8 +44,15 @@
 **Tema:** Exercícios mentais, passatempos e saúde cognitiva para terceira idade.
 **Página Oficial:** `https://duvieira85-cyber.github.io/indica/?tab=mente`
 
-### Produto Principal (Infoproduto / Digital)
+### Produtos Principais (Infoprodutos / Hotmart)
+* **🔥 Mente Ativa — 100 Missões do Cotidiano (ID: 9100966):** [Hotmart Oficial](https://go.hotmart.com/K108712282Q)
+  * **Rastreamento por canal:** [TikTok](https://go.hotmart.com/K108712282Q?src=tiktok_ma) · [Instagram](https://go.hotmart.com/K108712282Q?src=instagram_ma) · [YouTube](https://go.hotmart.com/K108712282Q?src=youtube_ma)
+  * **Checkout Direto:** [Pay Hotmart](https://pay.hotmart.com/K108712282Q)
 * **📘 Caderno Mente Ativa (Mais de 250 atividades em letra grande para imprimir):** [Hotmart Oficial](https://go.hotmart.com/H108495962U)
+  * **Rastreamento por canal:** [TikTok](https://go.hotmart.com/H108495962U?src=tiktok_ma) · [Instagram](https://go.hotmart.com/H108495962U?src=instagram_ma) · [YouTube](https://go.hotmart.com/H108495962U?src=youtube_ma)
+
+### Novo livro em preparação (produto complementar)
+* **🧭 Mapa de Memórias — 30 desafios de atenção, rotina e lembranças:** material original em produção, com exercícios de associação, sequência, orientação temporal e memória afetiva. Não substitui avaliação ou tratamento médico.
 
 ### Acessórios de Conforto & Estímulo Cognitivo
 | Produto | Mercado Livre (du85) | Shopee Oficial (Afiliados) |
