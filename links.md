@@ -108,3 +108,5 @@
 | Microfone USB de Mesa Yanmai GM-610 Preto | Ponto de Virada | https://meli.la/1rBFKUY |
 | Apoio de Leitura para Livro e Tablet Ajustável de Madeira Marrom | Mente Ativa | https://meli.la/2Q15P3s |
 | Luminária De Mesa Dapon Articulada Abajur Modelo Pixar Preta | Ponto de Virada | https://meli.la/2vPbYHg |
+| Babebi Memória Afetiva Jogo Terapêutico em Madeira | Mente Ativa | https://meli.la/1T2pqhY |
+| Planejador Financeiro Minhas Contas Organizadas Capa Dura | Ponto de Virada | https://meli.la/1PVSp9Z |
