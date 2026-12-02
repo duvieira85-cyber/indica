@@ -117,3 +117,9 @@
 | Luminária De Mesa Dapon Articulada Abajur Modelo Pixar Preta | Ponto de Virada | https://meli.la/2vPbYHg |
 | Babebi Memória Afetiva Jogo Terapêutico em Madeira | Mente Ativa | https://meli.la/1T2pqhY |
 | Planejador Financeiro Minhas Contas Organizadas Capa Dura | Ponto de Virada | https://meli.la/1PVSp9Z |
+
+### Novos links (02/12/2026)
+| Produto | Canal | Mercado Livre (du85) |
+| :--- | :--- | :--- |
+| Cofrinho Desafio Economia MDF | Ponto de Virada | https://meli.la/1fYXVm8 |
+| Kit 3 Canetas Pilot Super Grip 1.6mm | Mente Ativa | https://meli.la/2p3MdDD |
